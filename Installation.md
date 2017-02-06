@@ -1,6 +1,6 @@
 # What is a userscript and how to use them?
 
-A userscript is a little JavaScript file that gets injected into a webpage to alter it in various ways. It could remove some annoying ads, automate some functionality or even add new content. Browsers do not have the functionality to inject userscripts into webpage built-in, but an addon named [Tampermonkey](https://tampermonkey.net/) allows for this.
+A userscript is a little JavaScript file that gets injected into a webpage to alter it in various ways. It could remove some annoying ads, automate some functionality or even add new content. Browsers do not have the functionality to inject userscripts into a webpage built-in, but an addon named [Tampermonkey](https://tampermonkey.net/) allows for this.
 
 Tampermonkey is available for many different browsers, including Google Chrome and Firefox. To install Tampermonkey, visit their website, search for it in your browser's store or use one of these links:
 
